@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>敦煌莫高窟 - 详情页</title>
+    <style>
+        @font-face {
+            font-family: 'Dunhuang';
+            src: url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700&display=swap');
+            font-weight: normal;
+            font-style: normal;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Dunhuang', 'Noto Serif SC', serif;
+            background: #f5e6d3;
+            color: #5d4037;
+            line-height: 1.6;
+        }
+        .header {
+            background: linear-gradient(135deg, #8a5a3b 0%, #6d4a2f 100%);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+        .nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        .nav-links li {
+            margin-left: 30px;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .nav-links a:hover {
+            color: #f5e6d3;
+        }
+        .main {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .article {
+            background: white;
+            border-radius: 8px;
+            padding: 40px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .article-title {
+            font-size: 2.5rem;
+            color: #8a5a3b;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .article-meta {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #888;
+        }
+        .article-content {
+            margin-bottom: 30px;
+        }
+        .article-content h3 {
+            font-size: 1.5rem;
+            color: #8a5a3b;
+            margin: 20px 0 10px;
+        }
+        .article-content p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        .article-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .article-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .gallery-item {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .gallery-caption {
+            padding: 10px;
+            text-align: center;
+            background: #f9f9f9;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background: #8a5a3b;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        .back-link:hover {
+            background: #6d4a2f;
+            transform: translateY(-2px);
+        }
+        .footer {
+            background: #333;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            margin-top: 60px;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .footer p {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">敦煌</div>
+            <ul class="nav-links">
+                <li><a href="敦煌首页.html">首页</a></li>
+                <li><a href="#">文化</a></li>
+                <li><a href="#">艺术</a></li>
+                <li><a href="#">旅游</a></li>
+                <li><a href="#">关于</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main class="main">
+        <article class="article">
+            <h1 class="article-title">敦煌莫高窟：千年佛教艺术的瑰宝</h1>
+            <div class="article-meta">
+                <span>发布时间：2026-03-25</span> | 
+                <span>分类：文化遗产</span>
+            </div>
+            
+            <div class="article-content">
+                <img src="img/莫高窟.jpg" alt="莫高窟全景" class="article-image">
+                
+                <p>敦煌莫高窟，俗称千佛洞，坐落在河西走廊西端的敦煌。它始建于前秦宣昭帝苻坚时期，后历经北朝、隋朝、唐朝、五代十国、西夏、元朝等历代的兴建，形成巨大的规模，有洞窟735个，壁画4.5万平方米、泥质彩塑2415尊，是世界上现存规模最大、内容最丰富的佛教艺术地。</p>
+                
+                <h3>历史沿革</h3>
+                <p>莫高窟的开凿始于公元366年，据唐代《李克让重修莫高窟佛龛碑》记载，前秦建元二年（366年），僧人乐僔路经此山，忽见金光闪耀，如现万佛，于是便在岩壁上开凿了第一个洞窟。此后，法良禅师等又继续在此建洞修禅，称为"漠高窟"，意为"沙漠的高处"。后世因"漠"与"莫"通用，便改称为"莫高窟"。</p>
+                
+                <p>隋唐时期，随着丝绸之路的繁荣，莫高窟更是兴盛，在武则天时有洞窟千余个。安史之乱后，敦煌先后由吐蕃和归义军占领，但造像活动未受太大影响。北宋、西夏和元代，莫高窟渐趋衰落，仅以重修前朝窟室为主，新建极少。</p>
+                
+                <h3>艺术价值</h3>
+                <p>莫高窟的艺术特点主要表现在建筑、塑像和壁画三者的有机结合上。窟形建制分为禅窟、殿堂窟、塔庙窟、穹隆顶窟、影窟等多种形制；彩塑分圆塑、浮塑、影塑、善业塑等；壁画类别分尊像画、经变画、故事画、佛教史迹画、建筑画、山水画、供养画、动物画、装饰画等不同内容，系统反映了十六国、北魏、西魏、北周、隋、唐、五代、宋、西夏、元等十多个朝代及东西方文化交流的各个方面，成为人类稀有的文化宝藏。</p>
+                
+                <div class="article-gallery">
+                    <div class="gallery-item">
+                        <img src="img/佛.jpg" alt="莫高窟佛像">
+                        <div class="gallery-caption">莫高窟佛像</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/壁画.jpg" alt="敦煌壁画">
+                        <div class="gallery-caption">敦煌壁画</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="img/莫高窟洞窟.jpg" alt="莫高窟洞窟">
+                        <div class="gallery-caption">莫高窟洞窟</div>
+                    </div>
+                </div>
+                
+                <h3>保护与传承</h3>
+                <p>1961年，莫高窟被中华人民共和国国务院公布为第一批全国重点文物保护单位之一。1987年，莫高窟被联合国教科文组织列为世界文化遗产。为了保护这一珍贵的文化遗产，敦煌研究院一直在进行着不懈的努力，包括壁画修复、数字化保护、游客管理等方面的工作。</p>
+                
+                <p>如今，莫高窟不仅是中国的文化瑰宝，也是全人类的共同财富。每年吸引着来自世界各地的游客前来参观，感受千年佛教艺术的魅力。</p>
+            </div>
+            
+            <a href="敦煌首页.html" class="back-link">返回首页</a>
+        </article>
+    </main>
+    
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2026 敦煌文化网站</p>
+            <p>探索千年文化，传承丝路精神</p>
+            <p><a href="敦煌.html" style="color: white; text-decoration: none;">返回引导页</a></p>
+        </div>
+    </footer>
+</body>
+</html>
